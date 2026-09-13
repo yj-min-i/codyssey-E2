@@ -20,8 +20,8 @@ Python 기본 문법과 클래스, 파일 입출력(JSON), Git 기초 흐름을 
 
 ## 3. 실행 방법
 ```bash
-git clone https://github.com/yj-min-i/codyssey-mission2.git
-cd codyssey-mission2
+git clone https://github.com/yj-min-i/codyssey-E2.git
+cd codyssey-E2
 python3 main.py
 ```
 - 요구 환경: Python 3.10 이상 (외부 라이브러리 없이 표준 라이브러리만 사용)
@@ -44,7 +44,7 @@ python3 main.py
 
 ## 5. 파일 구조
 ```
-codyssey-mission2/
+codyssey-E2/
 ├── main.py            # 프로그램 시작점, 예외 처리 및 실행 흐름
 ├── quiz.py            # Quiz 클래스 (문제 1개 표현, 출력/채점/JSON 변환)
 ├── quiz_game.py       # QuizGame 클래스 (메뉴, 입력 검증, 각 기능, 저장/불러오기)
@@ -104,7 +104,7 @@ codyssey-mission2/
 
 ![Git 로그](docs/screenshots/git_log.png)
 
-- 원격 저장소: https://github.com/yj-min-i/codyssey-mission2
+- 원격 저장소: https://github.com/yj-min-i/codyssey-E2
 - 병합 시 `--no-ff` 옵션을 사용해 병합 지점이 로그에 별도 커밋으로 남도록 했습니다. (위 git log 스크린샷에서 `Merge:` 커밋과 브랜치 분기(`|\`, `|/`)를 확인할 수 있습니다.)
 
 ## 10. 구현한 보너스 과제
